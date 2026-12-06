@@ -18,3 +18,28 @@ To create the knowledge_base's content:
 ```bash
 python knowledge_base/create_knowledge_base.py
 ```
+
+Load the docuements:
+```bash
+python -m rag.document_loader
+```
+
+Chunk the documents:
+```bash
+python -m rag.chunking
+```
+
+Create the Vector Store:
+```bash
+python -m rag.vector_store
+```
+
+System to retrieve the most relevent chunks when answering a query:
+```bash
+python -m rag.retrieval
+```
+
+
+```bash
+python -m rag.generation
+```
