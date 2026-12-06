@@ -1,4 +1,3 @@
-
 langchain
 langchain-core
 langchain-community
@@ -13,8 +12,8 @@ transformers
 torch
 python-dotenv
 streamlit
-duckduckgo-search
 rank-bm25
 scikit-learn
 pandas
 numpy
+ddgs
