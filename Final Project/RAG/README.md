@@ -43,3 +43,12 @@ python -m rag.retrieval
 ```bash
 python -m rag.generation
 ```
+
+To test if the models answers correctly:
+```bash
+python -m evaluation.test_rag
+```
+
+Notes on what we can see:
+It would seem that the LLM uses an impertinent document from time to time.
+For some responses , it extrapolates informations from documents.
