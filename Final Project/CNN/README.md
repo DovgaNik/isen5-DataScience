@@ -83,3 +83,5 @@ Test Accuracy: 0.9167
 | **weighted avg** | 0.9167 | 0.9167 | 0.9167 | 36 |
 
 ![](readme_images/confusion_matrix.png)
+
+![](readme_images/examples.png)
