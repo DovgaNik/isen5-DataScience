@@ -1,0 +1,17 @@
+Apache Hadoop is an open-source framework designed
+for distributed storage and processing of large datasets.
+
+Hadoop Distributed File System (HDFS) distributes
+data across multiple machines.
+
+HDFS uses NameNode and DataNode services.
+The NameNode manages filesystem metadata.
+DataNodes store the actual data blocks.
+
+YARN manages cluster resources and job scheduling.
+
+MapReduce is a programming model for distributed
+data processing using map and reduce operations.
+
+Hadoop provides scalability and fault tolerance
+through distributed storage and processing.

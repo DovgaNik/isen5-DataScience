@@ -1,0 +1,25 @@
+Retrieval-Augmented Generation (RAG) combines
+information retrieval with Large Language Models.
+
+A typical RAG pipeline contains document loading,
+document splitting, embedding generation,
+vector storage, retrieval and answer generation.
+
+Documents are divided into smaller chunks.
+An embedding model transforms each chunk into
+a numerical vector representing its semantic meaning.
+
+A vector database such as ChromaDB stores
+the embeddings and associated metadata.
+
+When a user submits a question, the system retrieves
+relevant chunks using similarity search.
+
+The retrieved information is added to the prompt
+provided to the Large Language Model.
+
+RAG can improve answer relevance and provide
+responses grounded in an external knowledge base.
+
+Advanced RAG methods include hybrid search,
+reranking, metadata filtering and query rewriting.

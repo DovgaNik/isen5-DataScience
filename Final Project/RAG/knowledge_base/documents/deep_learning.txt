@@ -1,0 +1,19 @@
+Deep Learning is a subset of Machine Learning
+based on neural networks with multiple layers.
+
+Artificial neural networks consist of interconnected
+neurons organized into input, hidden and output layers.
+
+Training commonly uses forward propagation,
+a loss function and backpropagation.
+
+Gradient descent and its variants optimize model parameters.
+
+Convolutional Neural Networks are widely used
+for image processing.
+
+Recurrent Neural Networks and Transformers
+are used for sequential and language tasks.
+
+Deep Learning applications include computer vision,
+speech recognition and natural language processing.

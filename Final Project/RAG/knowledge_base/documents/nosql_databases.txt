@@ -1,0 +1,15 @@
+NoSQL databases are designed to store and manage
+data using models other than traditional relational tables.
+
+Common NoSQL database types include document databases,
+key-value stores, column-family databases and graph databases.
+
+MongoDB is an example of a document-oriented database.
+Redis is commonly used as a key-value data store.
+Apache Cassandra is a wide-column database.
+
+NoSQL systems are useful for flexible schemas,
+distributed architectures and large-scale applications.
+
+The choice between SQL and NoSQL depends on data structure,
+consistency requirements and application workload.

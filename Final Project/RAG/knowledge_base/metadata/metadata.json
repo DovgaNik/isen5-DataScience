@@ -1,0 +1,122 @@
+[
+    {
+        "filename": "python_programming.txt",
+        "title": "Introduction to Python Programming",
+        "category": "Software Development",
+        "technology": "Python",
+        "difficulty": "Beginner",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    },
+    {
+        "filename": "object_oriented_programming.txt",
+        "title": "Object-Oriented Programming",
+        "category": "Software Development",
+        "technology": "Python",
+        "difficulty": "Intermediate",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    },
+    {
+        "filename": "software_development_lifecycle.txt",
+        "title": "Software Development Lifecycle",
+        "category": "Software Development",
+        "technology": "Software Engineering",
+        "difficulty": "Beginner",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    },
+    {
+        "filename": "software_design_patterns.txt",
+        "title": "Software Design Patterns",
+        "category": "Software Development",
+        "technology": "Software Engineering",
+        "difficulty": "Intermediate",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    },
+    {
+        "filename": "sql_relational_databases.txt",
+        "title": "SQL and Relational Databases",
+        "category": "Database Systems",
+        "technology": "SQL",
+        "difficulty": "Beginner",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    },
+    {
+        "filename": "nosql_databases.txt",
+        "title": "Introduction to NoSQL Databases",
+        "category": "Database Systems",
+        "technology": "NoSQL",
+        "difficulty": "Intermediate",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    },
+    {
+        "filename": "big_data_fundamentals.txt",
+        "title": "Big Data Fundamentals",
+        "category": "Big Data",
+        "technology": "Big Data",
+        "difficulty": "Beginner",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    },
+    {
+        "filename": "apache_hadoop.txt",
+        "title": "Apache Hadoop Architecture",
+        "category": "Big Data",
+        "technology": "Apache Hadoop",
+        "difficulty": "Intermediate",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    },
+    {
+        "filename": "apache_spark.txt",
+        "title": "Apache Spark for Big Data Processing",
+        "category": "Big Data",
+        "technology": "Apache Spark",
+        "difficulty": "Intermediate",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    },
+    {
+        "filename": "machine_learning.txt",
+        "title": "Introduction to Machine Learning",
+        "category": "Artificial Intelligence",
+        "technology": "Machine Learning",
+        "difficulty": "Beginner",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    },
+    {
+        "filename": "deep_learning.txt",
+        "title": "Deep Learning Fundamentals",
+        "category": "Artificial Intelligence",
+        "technology": "Deep Learning",
+        "difficulty": "Advanced",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    },
+    {
+        "filename": "retrieval_augmented_generation.txt",
+        "title": "Retrieval-Augmented Generation",
+        "category": "Artificial Intelligence",
+        "technology": "RAG",
+        "difficulty": "Advanced",
+        "document_type": "Technical Documentation",
+        "language": "English",
+        "source": "Manual Knowledge Base"
+    }
+]

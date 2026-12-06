@@ -1,0 +1,18 @@
+Apache Spark is a distributed computing framework
+used for large-scale data processing and analytics.
+
+Spark supports batch processing, streaming,
+machine learning and graph processing.
+
+Its main components include Spark Core,
+Spark SQL, Structured Streaming, MLlib and GraphX.
+
+Spark uses Resilient Distributed Datasets (RDDs)
+and DataFrames for distributed data processing.
+
+Lazy evaluation allows Spark to optimize execution plans.
+Caching can improve performance when datasets
+are reused across multiple operations.
+
+Spark is commonly used for ETL pipelines,
+data analytics and machine learning workflows.

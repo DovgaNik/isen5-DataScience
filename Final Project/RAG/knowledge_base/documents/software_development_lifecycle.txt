@@ -1,0 +1,16 @@
+The Software Development Lifecycle (SDLC) describes
+the main stages involved in building software systems.
+
+Its common phases include planning, requirements analysis,
+system design, implementation, testing, deployment
+and maintenance.
+
+Agile development uses iterative cycles to deliver
+software incrementally and adapt to changing requirements.
+
+Testing helps identify defects and improve software quality.
+Continuous Integration and Continuous Deployment
+automate software integration and delivery.
+
+A well-defined SDLC improves project management,
+software quality and team collaboration.

@@ -1,0 +1,17 @@
+Big Data refers to datasets whose size, speed or complexity
+make traditional data processing approaches insufficient.
+
+The concept is commonly described through five Vs:
+Volume, Velocity, Variety, Veracity and Value.
+
+Volume refers to the amount of data.
+Velocity describes the speed of data generation.
+Variety represents different data formats.
+Veracity concerns data quality and reliability.
+Value represents useful information extracted from data.
+
+Big Data technologies support distributed storage,
+parallel processing and large-scale analytics.
+
+Applications include recommendation systems,
+fraud detection, business intelligence and forecasting.
