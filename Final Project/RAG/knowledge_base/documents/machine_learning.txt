@@ -1,0 +1,18 @@
+Machine Learning is a branch of Artificial Intelligence
+that enables systems to learn patterns from data.
+
+Supervised learning uses labeled training examples.
+Classification and regression are common tasks.
+
+Unsupervised learning discovers patterns in unlabeled data.
+Clustering and dimensionality reduction are examples.
+
+Reinforcement learning trains agents through interactions
+with an environment using rewards and penalties.
+
+Machine learning workflows include data collection,
+preprocessing, feature engineering, model training,
+evaluation and deployment.
+
+Common algorithms include decision trees,
+linear regression, random forests and neural networks.

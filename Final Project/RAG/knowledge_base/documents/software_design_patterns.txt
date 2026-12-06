@@ -1,0 +1,17 @@
+Software design patterns are reusable solutions
+to recurring software design problems.
+
+Creational patterns focus on object creation.
+The Singleton and Factory patterns are examples.
+
+Structural patterns organize classes and objects.
+The Adapter and Decorator patterns are examples.
+
+Behavioral patterns define communication between objects.
+The Observer and Strategy patterns are examples.
+
+Design patterns improve code maintainability,
+flexibility and reusability.
+
+They should be selected according to the actual
+requirements of a software system.

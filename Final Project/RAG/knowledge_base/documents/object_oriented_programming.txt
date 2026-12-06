@@ -1,0 +1,15 @@
+Object-Oriented Programming (OOP) is a programming paradigm
+based on objects and classes.
+
+A class defines the structure and behavior of objects.
+An object is an instance of a class.
+
+The four fundamental principles of OOP are encapsulation,
+inheritance, polymorphism and abstraction.
+
+Encapsulation groups data and methods inside a class.
+Inheritance allows a class to reuse another class behavior.
+Polymorphism allows different objects to share an interface.
+Abstraction hides implementation details.
+
+OOP improves code organization, maintainability and reuse.

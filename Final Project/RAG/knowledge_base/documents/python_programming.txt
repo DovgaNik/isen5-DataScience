@@ -1,0 +1,15 @@
+Python is a high-level, interpreted programming language
+known for its readability and simplicity.
+
+Python supports several programming paradigms, including
+procedural, object-oriented and functional programming.
+
+Python is widely used in software development, automation,
+data science, artificial intelligence and web development.
+
+Important Python concepts include variables, data types,
+conditional statements, loops, functions, modules and
+exception handling.
+
+Python provides a large ecosystem of libraries such as
+NumPy, Pandas, Scikit-learn and TensorFlow.

@@ -1,0 +1,17 @@
+A relational database stores data in structured tables
+containing rows and columns.
+
+SQL (Structured Query Language) is used to manage
+and retrieve data from relational databases.
+
+Important SQL operations include SELECT, INSERT,
+UPDATE and DELETE.
+
+Primary keys uniquely identify records.
+Foreign keys establish relationships between tables.
+
+Database normalization reduces data redundancy
+and improves data consistency.
+
+Transactions follow ACID properties:
+Atomicity, Consistency, Isolation and Durability.
