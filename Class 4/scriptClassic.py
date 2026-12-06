@@ -94,7 +94,7 @@ def create_knowledge_base():
 def build_chunks(documents):
 
     splitter = RecursiveCharacterTextSplitter(
-        chunk_size=500,
+        chunk_size=100,
         chunk_overlap=50
     )
 
@@ -129,16 +129,14 @@ def build_chunks(documents):
 # ============================================================
 
 def create_embedding():
-
     embeddings = OpenAIEmbeddings(
-        model="openai/text-embedding-3-small",
+        model="nvidia/nemotron-3.5-embed-1b:free",
         openai_api_key=os.getenv("OPENROUTER_KEY"),
         openai_api_base="https://openrouter.ai/api/v1",
         check_embedding_ctx_length=False
     )
 
     return embeddings
-
 
 # ============================================================
 # 4. BUILD VECTOR STORE
@@ -238,7 +236,7 @@ def generate_answer(prompt):
     from langchain_openai import ChatOpenAI
 
     llm = ChatOpenAI(
-        model="mistralai/mistral-nemo",
+        model="nvidia/nemotron-3.5-super-vl:free",
         openai_api_key=os.getenv("OPENROUTER_KEY"),
         openai_api_base="https://openrouter.ai/api/v1"
     )
@@ -274,7 +272,7 @@ def main():
     )
 
     # User question
-    question = "How does vector search work?"
+    question = "How does vector search work? And what is BM25?"
 
     # Metadata-aware retrieval
     retrieved_chunks = retrieve(
